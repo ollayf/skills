@@ -1,0 +1,5 @@
+agents-workspace/
+.env
+.env.*
+!.env.example
+.DS_Store
