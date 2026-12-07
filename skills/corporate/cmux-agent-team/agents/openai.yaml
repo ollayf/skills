@@ -1,0 +1,4 @@
+interface:
+  display_name: "cmux Agent Team"
+  short_description: "Run parallel streams as agent sessions in worktrees and cmux split panes"
+  default_prompt: "Use $cmux-agent-team to plan the streams, create a worktree and brief for each, and launch one manager per stream in a cmux split pane."

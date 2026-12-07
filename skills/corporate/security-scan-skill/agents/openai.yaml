@@ -1,0 +1,4 @@
+interface:
+  display_name: "Security Scan Skill"
+  short_description: "Scan anything from someone else before install, and your own skills before they go public"
+  default_prompt: "Use $security-scan-skill: for something from someone else, fetch it at a fixed version, scan it and give SAFE, NEEDS YOUR DECISION or DO NOT INSTALL; for one of your own skills going public, run the outgoing scan and give READY TO PUBLISH, FIX BEFORE PUBLISHING, NEEDS YOUR DECISION or DO NOT PUBLISH."

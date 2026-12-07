@@ -1,0 +1,20 @@
+{
+  "name": "corporate",
+  "version": "0.8.6",
+  "description": "Skills held to the higher bar: fit for corporate, higher-risk work, where code quality matters most.",
+  "author": {
+    "name": "ollayf",
+    "url": "https://github.com/ollayf"
+  },
+  "repository": "https://github.com/ollayf/skills",
+  "license": "MIT",
+  "skills": [
+    "./check-commit",
+    "./cmux-agent-team",
+    "./explain-simply",
+    "./new-github-repo",
+    "./pause-gracefully",
+    "./security-scan-skill",
+    "./self-update-skill"
+  ]
+}

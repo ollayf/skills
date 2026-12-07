@@ -1,0 +1,20 @@
+{
+  "cmux": {
+    "repo": "manaflow-ai/cmux",
+    "path": "skills/cmux",
+    "commit": "2aae7f846effde180d6b1a1c70c8c8640b76bf23",
+    "tree": "f458a8f5b7fc2ff390f0bef6d1a904d63e22e284",
+    "audited": "2026-11-28",
+    "local_changes": []
+  },
+  "cmux-workspace": {
+    "repo": "manaflow-ai/cmux",
+    "path": "skills/cmux-workspace",
+    "commit": "2aae7f846effde180d6b1a1c70c8c8640b76bf23",
+    "tree": "ae86b33a503a1da417e8560c194679012f0546b3",
+    "audited": "2026-11-28",
+    "local_changes": [
+      "Remove the \"Contributor reloads\" section: it runs ./scripts/reload.sh from the cmux source tree."
+    ]
+  }
+}

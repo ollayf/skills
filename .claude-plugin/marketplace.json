@@ -1,0 +1,22 @@
+{
+  "name": "ollayf",
+  "owner": {
+    "name": "ollayf",
+    "url": "https://github.com/ollayf"
+  },
+  "description": "ollayf's agent skills for Claude Code and Codex, in two plugins: corporate and personal.",
+  "plugins": [
+    {
+      "name": "corporate",
+      "source": "./skills/corporate",
+      "description": "Skills held to the higher bar: fit for corporate, higher-risk work, where code quality matters most.",
+      "category": "productivity"
+    },
+    {
+      "name": "personal",
+      "source": "./skills/personal",
+      "description": "Skills for personal, lower-risk use.",
+      "category": "productivity"
+    }
+  ]
+}
