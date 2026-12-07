@@ -8,3 +8,4 @@ matters most. Install with the `corporate` plugin.
 - [`check-commit`](check-commit/SKILL.md): Review the current Git worktree before a commit.
 - [`cmux-agent-team`](cmux-agent-team/SKILL.md): Run several features or experiments at once as a team of agent sessions in cmux, each in its own git worktree and branch, visible side by side as split panes.
 - [`explain-simply`](explain-simply/SKILL.md): Explain concepts, code, systems, math, or errors in the simplest and clearest way possible — a one-sentence answer in plain English, a small ASCII diagram, and an analogy when the user still isn't…
+- [`pause-gracefully`](pause-gracefully/SKILL.md): Pause everything running in this session quickly and safely, so the work can resume later.

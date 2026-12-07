@@ -1,6 +1,6 @@
 {
   "name": "corporate",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "Skills held to the higher bar: fit for corporate, higher-risk work, where code quality matters most.",
   "author": {
     "name": "ollayf",
@@ -11,6 +11,7 @@
   "skills": [
     "./check-commit",
     "./cmux-agent-team",
-    "./explain-simply"
+    "./explain-simply",
+    "./pause-gracefully"
   ]
 }
