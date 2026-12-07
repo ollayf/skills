@@ -9,7 +9,7 @@ import shlex
 import subprocess
 import sys
 
-VERSION = "2.0.0"
+VERSION = "2.0.1"
 SETTINGS_NAME = "new-github-repo/settings.json"
 STATE_NAME = "new-github-repo.json"
 PR_TEMPLATE_PATH = ".github/pull_request_template.md"

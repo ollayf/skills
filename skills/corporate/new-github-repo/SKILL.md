@@ -3,7 +3,7 @@ name: new-github-repo
 description: Create a brand-new GitHub repository for a new project with new-repo defaults (private, owned by the gh login or a configured owner, default branch develop, develop and main at the first commit, README, .gitignore and PR template, main protected by a ruleset when public), created in a folder the user names. Use only when the user asks for a new GitHub repository or a new project on GitHub, such as "create a repo for X", "make a new GitHub repo", "start a new project called X on GitHub". Not for putting an existing local folder on GitHub, and never to try something out.
 compatibility: Requires Git, Python 3.9 or newer, and gh logged in with the repo scope.
 metadata:
-  version: 2.0.0
+  version: 2.0.1
 ---
 
 # New GitHub repository
@@ -87,12 +87,3 @@ On `FAILED` (exit 1), report the failed step, the error, and the script's Done a
 lists. Never call a repository finished while anything is in Not done. If the repository
 was created on GitHub, say so. After the cause is fixed, the same `publish` command
 continues from the failed step.
-
-## Test this skill
-
-```sh
-python3 -m unittest discover -s <skill-directory>/tests
-```
-
-The tests use a stand-in `gh`, a temporary home and a local bare remote. They never reach
-GitHub.
