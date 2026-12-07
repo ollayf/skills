@@ -1,6 +1,6 @@
 {
   "name": "personal",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Skills for personal, lower-risk use.",
   "author": {
     "name": "ollayf",
@@ -9,6 +9,7 @@
   "repository": "https://github.com/ollayf/skills",
   "license": "MIT",
   "skills": [
-    "./archive-general"
+    "./archive-general",
+    "./google-drive-authoring"
   ]
 }
