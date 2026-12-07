@@ -22,7 +22,7 @@ from rules import finding
 from surfaces import Surfaces
 from textscan import Result, scan_text
 
-VERSION = "2.1.0"
+VERSION = "2.1.1"
 FORMAT = 1
 OVERSIZED = 1024 * 1024
 SCAN_LIMIT = 5 * 1024 * 1024

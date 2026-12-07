@@ -3,7 +3,7 @@ name: security-scan-skill
 description: "Security scan in both directions. Incoming: run before installing or updating anything from someone else (skill, plugin, marketplace, MCP server, package): fetch it at a fixed version, scan it read-only, have a fresh subagent read every file, verdict SAFE, NEEDS YOUR DECISION or DO NOT INSTALL. Outgoing: run before one of the user's own skills goes to the public repository: the same checks plus a privacy check (name, email, home paths, private project, repository and machine names, secrets) and leftover intermediate files, verdict READY TO PUBLISH, FIX BEFORE PUBLISHING, NEEDS YOUR DECISION or DO NOT PUBLISH. Use when asked to scan, vet, audit or check a skill, plugin, MCP server or dependency for telemetry, data leaving the machine, prompt injection, hidden text, malicious code or personal data; before any third-party install or update; before publishing a skill; and when another skill (a setup or publishing step) asks for an Incoming or Outgoing scan."
 compatibility: Python 3.9 or newer and Git. No third-party packages. Network only to fetch the thing at a fixed version and to look up package names and versions in OSV, PyPI and npm (off with --offline).
 metadata:
-  version: 2.1.0
+  version: 2.1.1
 ---
 
 # Security scan skill
@@ -213,10 +213,3 @@ the Incoming scan (`scan.py scan`), and a publishing step runs the Outgoing scan
 (`scan.py outgoing`). Nothing here needs any particular caller. A caller runs
 `scripts/scan.py` and keeps no copy of the rules; a caller that cannot find the script
 must fail, never pass.
-
-## Test this skill
-
-`python3 -m unittest discover -s <this skill>/tests` runs hermetic tests. Every hostile
-fixture is built at run time in a temporary folder, and the lookups go to a local stand-in
-server. The Outgoing tests use made-up names, a made-up home folder and their own Git
-identity, never the user's.
