@@ -12,7 +12,7 @@ description: >-
   proposing anything, and writes nothing until the user approves. Not for authoring a new skill
   (`skill-creator`), maintaining CLAUDE.md, or writing a handoff for the next session (`handoff`).
 metadata:
-  version: 1.1.0
+  version: 1.1.1
 ---
 
 # Self-Update Skill
@@ -146,8 +146,3 @@ Two things should be true after a few rounds, and both are worth reporting when 
   never really questions — the ledger is accumulating notes instead of retiring decisions.
 - **"Asked and should not have been" stays empty.** A new entry there means the read side failed,
   not the write side. Check the pointer before you check the rows.
-
-## Test this skill
-
-`python3 -m unittest discover -s <skill-directory>/tests` runs offline tests with a temporary
-settings folder and transcript folder.
