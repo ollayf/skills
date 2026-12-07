@@ -3,7 +3,7 @@ name: check-commit
 description: Review the current Git worktree before a commit. Use when the user asks to check commit readiness, review changes before committing, check for leaked keys, or invokes check-commit. Inspect staged, unstaged, and untracked changes, run local security and hygiene checks, review correctness, and verify required tests. Report READY, BLOCKED, or NEEDS REVIEW with evidence. The review itself never commits or pushes.
 compatibility: Requires Git and Python 3.10 or newer. The bundled checker needs no third-party packages or network.
 metadata:
-  version: 1.0.1
+  version: 1.0.2
 ---
 
 # Check commit
@@ -123,16 +123,3 @@ Git instructions.
 Do not claim this checks what will be pushed: it reviews pending changes, not
 previous commits. If an actual key has already escaped, flag rotation/revocation
 and history review separately; deleting it from the worktree does not revoke it.
-
-## Test this skill
-
-```sh
-python3 <skill-directory>/scripts/run_evals.py
-```
-
-This runs hermetic integration tests using fresh temporary repositories and
-synthetic credentials. It commits only inside those temporary repositories and never
-accesses the network. Behavioral
-agent evaluation prompts and expectations are in `evals/evals.json`; run them
-with and without the skill in isolated fixtures, retaining reports and grades.
-Do not equate the automated script tests with an agent behavior evaluation.
